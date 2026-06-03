@@ -1,0 +1,3 @@
+b2b,order_count,quantity,revenue,customer_type
+False,119584,115806,77998822.51,B2C
+True,794,840,591220.79,B2B

@@ -1,0 +1,3 @@
+has_promotion,order_count,quantity,revenue,promotion_type
+False,46937,36798,25004243.3,Not Promoted
+True,73464,79848,53585800.0,Promoted
